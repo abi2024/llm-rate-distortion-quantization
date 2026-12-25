@@ -1,0 +1,22 @@
+{
+ "c4fisher/3": {
+  "spearman": 0.991457418578521,
+  "total": 1.868356877542782,
+  "total_wt2_empirical": 2.1086474851199983
+ },
+ "c4fisher/4": {
+  "spearman": 0.9921937380965664,
+  "total": 0.5191554132415562,
+  "total_wt2_empirical": 0.5825306625433803
+ },
+ "truefisher/3": {
+  "spearman": 0.9213205938369101,
+  "total": 1.3840219860584322,
+  "total_wt2_empirical": 2.1086474851199983
+ },
+ "truefisher/4": {
+  "spearman": 0.9354301970690659,
+  "total": 0.380979327381784,
+  "total_wt2_empirical": 0.5825306625433803
+ }
+}

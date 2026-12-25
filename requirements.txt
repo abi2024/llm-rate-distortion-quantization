@@ -1,0 +1,10 @@
+torch
+transformers>=5.20.2
+datasets
+accelerate
+constriction~=0.5.0
+lm-eval
+numpy
+matplotlib
+seaborn
+tqdm

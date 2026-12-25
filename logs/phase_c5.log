@@ -1,0 +1,105 @@
+STEP_START C5 try 1 2026-12-22T03:35:42Z
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (327252 > 131072). Running this sequence through the model will result in indexing errors
+Using the latest cached version of the dataset since Salesforce/wikitext couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'wikitext-2-raw-v1' at /workspace/ee127_rd_quant/hf/datasets/Salesforce___wikitext/wikitext-2-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Mon Dec 21 23:28:33 2026).
+`pretrained` model kwarg is not of type `str`. Many other model arguments may be ignored. Please do not launch via accelerate or use `parallelize=True` if passing an existing model this way.
+Passed an already-initialized model through `pretrained`, assuming single-process call to evaluate() or custom distributed integration
+Using the latest cached version of the dataset since baber/piqa couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /workspace/ee127_rd_quant/hf/datasets/baber___piqa/default/0.0.0/142f6d7367fd9877f0fb3b5734ea6a545f54cdd1 (last modified on Tue Dec 22 01:17:43 2026).
+Using the latest cached version of the dataset since allenai/ai2_arc couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'ARC-Easy' at /workspace/ee127_rd_quant/hf/datasets/allenai___ai2_arc/ARC-Easy/0.0.0/210d026faf9955653af8916fad021475a3f00453 (last modified on Tue Dec 22 01:17:50 2026).
+Using the latest cached version of the dataset since Rowan/hellaswag couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /workspace/ee127_rd_quant/hf/datasets/Rowan___hellaswag/default/0.0.0/218ec52e09a7e7462a5400043bb9a69a41d06b76 (last modified on Tue Dec 22 01:18:03 2026).
+Using the latest cached version of the dataset since allenai/winogrande couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'winogrande_xl' at /workspace/ee127_rd_quant/hf/datasets/allenai___winogrande/winogrande_xl/0.0.0/01e74176c63542e6b0bcb004dcdea22d94fb67b5 (last modified on Tue Dec 22 01:18:10 2026).
+Overwriting default num_fewshot of piqa from None to 0
+Overwriting default num_fewshot of arc_easy from None to 0
+Overwriting default num_fewshot of hellaswag from None to 0
+Overwriting default num_fewshot of winogrande from None to 0
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+RUNC qwen3/hadamard_uniform_3 {'wt2_ppl': 253.5343, 'c4_ppl': 356.3347, 'fixed_eff_bpp': 3.125, 'huffman_eff_bpp': 2.5774, 'rans_eff_bpp': 2.5312, 'shannon_eff_bpp': 2.5312} {'piqa': 0.5925, 'arc_easy': 0.3367, 'hellaswag': 0.3354, 'winogrande': 0.5051} 158s
+`pretrained` model kwarg is not of type `str`. Many other model arguments may be ignored. Please do not launch via accelerate or use `parallelize=True` if passing an existing model this way.
+Passed an already-initialized model through `pretrained`, assuming single-process call to evaluate() or custom distributed integration
+Using the latest cached version of the dataset since baber/piqa couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /workspace/ee127_rd_quant/hf/datasets/baber___piqa/default/0.0.0/142f6d7367fd9877f0fb3b5734ea6a545f54cdd1 (last modified on Tue Dec 22 01:17:43 2026).
+Using the latest cached version of the dataset since allenai/ai2_arc couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'ARC-Easy' at /workspace/ee127_rd_quant/hf/datasets/allenai___ai2_arc/ARC-Easy/0.0.0/210d026faf9955653af8916fad021475a3f00453 (last modified on Tue Dec 22 01:17:50 2026).
+Using the latest cached version of the dataset since Rowan/hellaswag couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /workspace/ee127_rd_quant/hf/datasets/Rowan___hellaswag/default/0.0.0/218ec52e09a7e7462a5400043bb9a69a41d06b76 (last modified on Tue Dec 22 01:18:03 2026).
+Using the latest cached version of the dataset since allenai/winogrande couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'winogrande_xl' at /workspace/ee127_rd_quant/hf/datasets/allenai___winogrande/winogrande_xl/0.0.0/01e74176c63542e6b0bcb004dcdea22d94fb67b5 (last modified on Tue Dec 22 01:18:10 2026).
+Overwriting default num_fewshot of piqa from None to 0
+Overwriting default num_fewshot of arc_easy from None to 0
+Overwriting default num_fewshot of hellaswag from None to 0
+Overwriting default num_fewshot of winogrande from None to 0
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+RUNC qwen3/hadamard_uniform_4 {'wt2_ppl': 12.7106, 'c4_ppl': 21.0663, 'fixed_eff_bpp': 4.125, 'huffman_eff_bpp': 3.6308, 'rans_eff_bpp': 3.605, 'shannon_eff_bpp': 3.605} {'piqa': 0.7138, 'arc_easy': 0.6536, 'hellaswag': 0.5941, 'winogrande': 0.6227} 156s
+[ERROR] `past_key_values` is part of Lfm3Model.forward's signature, but not documented. Make sure to add it to the docstring of the function in /workspace/ee127_rd_quant/hf/modules/transformers_modules/LiquidAI/LFM3_hyphen_1_dot_7B_hyphen_Base/9078183e52eccec520d59cbd482ab1562709634e/modeling_lfm3.py.
+[ERROR] `past_key_values` is part of Lfm3ForCausalLM.forward's signature, but not documented. Make sure to add it to the docstring of the function in /workspace/ee127_rd_quant/hf/modules/transformers_modules/LiquidAI/LFM3_hyphen_1_dot_7B_hyphen_Base/9078183e52eccec520d59cbd482ab1562709634e/modeling_lfm3.py.
+Using the latest cached version of the dataset since Salesforce/wikitext couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'wikitext-2-raw-v1' at /workspace/ee127_rd_quant/hf/datasets/Salesforce___wikitext/wikitext-2-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Mon Dec 21 23:28:33 2026).
+/workspace/ee127_rd_quant/hf/modules/transformers_modules/LiquidAI/LFM3_hyphen_1_dot_7B_hyphen_Base/9078183e52eccec520d59cbd482ab1562709634e/modeling_lfm3.py:522: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `create_causal_mask`. Use `cache` instead.
+  causal_mask_mapping["full_attention"] = create_causal_mask(**mask_kwargs, layer_idx=layer_idx)
+/workspace/ee127_rd_quant/hf/modules/transformers_modules/LiquidAI/LFM3_hyphen_1_dot_7B_hyphen_Base/9078183e52eccec520d59cbd482ab1562709634e/modeling_lfm3.py:525: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `create_sliding_window_causal_mask`. Use `cache` instead.
+  causal_mask_mapping["sliding_attention"] = create_sliding_window_causal_mask(
+/workspace/ee127_rd_quant/hf/modules/transformers_modules/LiquidAI/LFM3_hyphen_1_dot_7B_hyphen_Base/9078183e52eccec520d59cbd482ab1562709634e/modeling_lfm3.py:529: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `create_recurrent_attention_mask`. Use `cache` instead.
+  causal_mask_mapping["conv"] = create_recurrent_attention_mask(**mask_kwargs)
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+/workspace/ee127_rd_quant/hf/modules/transformers_modules/LiquidAI/LFM3_hyphen_1_dot_7B_hyphen_Base/9078183e52eccec520d59cbd482ab1562709634e/modeling_lfm3.py:522: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `create_causal_mask`. Use `cache` instead.
+  causal_mask_mapping["full_attention"] = create_causal_mask(**mask_kwargs, layer_idx=layer_idx)
+/workspace/ee127_rd_quant/hf/modules/transformers_modules/LiquidAI/LFM3_hyphen_1_dot_7B_hyphen_Base/9078183e52eccec520d59cbd482ab1562709634e/modeling_lfm3.py:525: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `create_sliding_window_causal_mask`. Use `cache` instead.
+  causal_mask_mapping["sliding_attention"] = create_sliding_window_causal_mask(
+/workspace/ee127_rd_quant/hf/modules/transformers_modules/LiquidAI/LFM3_hyphen_1_dot_7B_hyphen_Base/9078183e52eccec520d59cbd482ab1562709634e/modeling_lfm3.py:529: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `create_recurrent_attention_mask`. Use `cache` instead.
+  causal_mask_mapping["conv"] = create_recurrent_attention_mask(**mask_kwargs)
+`pretrained` model kwarg is not of type `str`. Many other model arguments may be ignored. Please do not launch via accelerate or use `parallelize=True` if passing an existing model this way.
+Passed an already-initialized model through `pretrained`, assuming single-process call to evaluate() or custom distributed integration
+Using the latest cached version of the dataset since baber/piqa couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /workspace/ee127_rd_quant/hf/datasets/baber___piqa/default/0.0.0/142f6d7367fd9877f0fb3b5734ea6a545f54cdd1 (last modified on Tue Dec 22 01:17:43 2026).
+Using the latest cached version of the dataset since allenai/ai2_arc couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'ARC-Easy' at /workspace/ee127_rd_quant/hf/datasets/allenai___ai2_arc/ARC-Easy/0.0.0/210d026faf9955653af8916fad021475a3f00453 (last modified on Tue Dec 22 01:17:50 2026).
+Using the latest cached version of the dataset since Rowan/hellaswag couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /workspace/ee127_rd_quant/hf/datasets/Rowan___hellaswag/default/0.0.0/218ec52e09a7e7462a5400043bb9a69a41d06b76 (last modified on Tue Dec 22 01:18:03 2026).
+Using the latest cached version of the dataset since allenai/winogrande couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'winogrande_xl' at /workspace/ee127_rd_quant/hf/datasets/allenai___winogrande/winogrande_xl/0.0.0/01e74176c63542e6b0bcb004dcdea22d94fb67b5 (last modified on Tue Dec 22 01:18:10 2026).
+Overwriting default num_fewshot of piqa from None to 0
+Overwriting default num_fewshot of arc_easy from None to 0
+Overwriting default num_fewshot of hellaswag from None to 0
+Overwriting default num_fewshot of winogrande from None to 0
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+RUNC lfm3/hadamard_uniform_3 {'wt2_ppl': 15.6473, 'c4_ppl': 25.9768, 'fixed_eff_bpp': 3.125, 'huffman_eff_bpp': 2.578, 'rans_eff_bpp': 2.5318, 'shannon_eff_bpp': 2.5318} {'piqa': 0.624, 'arc_easy': 0.468, 'hellaswag': 0.5051, 'winogrande': 0.5643} 164s
+/workspace/ee127_rd_quant/hf/modules/transformers_modules/LiquidAI/LFM3_hyphen_1_dot_7B_hyphen_Base/9078183e52eccec520d59cbd482ab1562709634e/modeling_lfm3.py:522: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `create_causal_mask`. Use `cache` instead.
+  causal_mask_mapping["full_attention"] = create_causal_mask(**mask_kwargs, layer_idx=layer_idx)
+/workspace/ee127_rd_quant/hf/modules/transformers_modules/LiquidAI/LFM3_hyphen_1_dot_7B_hyphen_Base/9078183e52eccec520d59cbd482ab1562709634e/modeling_lfm3.py:525: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `create_sliding_window_causal_mask`. Use `cache` instead.
+  causal_mask_mapping["sliding_attention"] = create_sliding_window_causal_mask(
+/workspace/ee127_rd_quant/hf/modules/transformers_modules/LiquidAI/LFM3_hyphen_1_dot_7B_hyphen_Base/9078183e52eccec520d59cbd482ab1562709634e/modeling_lfm3.py:529: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `create_recurrent_attention_mask`. Use `cache` instead.
+  causal_mask_mapping["conv"] = create_recurrent_attention_mask(**mask_kwargs)
+`pretrained` model kwarg is not of type `str`. Many other model arguments may be ignored. Please do not launch via accelerate or use `parallelize=True` if passing an existing model this way.
+Passed an already-initialized model through `pretrained`, assuming single-process call to evaluate() or custom distributed integration
+Using the latest cached version of the dataset since baber/piqa couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /workspace/ee127_rd_quant/hf/datasets/baber___piqa/default/0.0.0/142f6d7367fd9877f0fb3b5734ea6a545f54cdd1 (last modified on Tue Dec 22 01:17:43 2026).
+Using the latest cached version of the dataset since allenai/ai2_arc couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'ARC-Easy' at /workspace/ee127_rd_quant/hf/datasets/allenai___ai2_arc/ARC-Easy/0.0.0/210d026faf9955653af8916fad021475a3f00453 (last modified on Tue Dec 22 01:17:50 2026).
+Using the latest cached version of the dataset since Rowan/hellaswag couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /workspace/ee127_rd_quant/hf/datasets/Rowan___hellaswag/default/0.0.0/218ec52e09a7e7462a5400043bb9a69a41d06b76 (last modified on Tue Dec 22 01:18:03 2026).
+Using the latest cached version of the dataset since allenai/winogrande couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'winogrande_xl' at /workspace/ee127_rd_quant/hf/datasets/allenai___winogrande/winogrande_xl/0.0.0/01e74176c63542e6b0bcb004dcdea22d94fb67b5 (last modified on Tue Dec 22 01:18:10 2026).
+Overwriting default num_fewshot of piqa from None to 0
+Overwriting default num_fewshot of arc_easy from None to 0
+Overwriting default num_fewshot of hellaswag from None to 0
+Overwriting default num_fewshot of winogrande from None to 0
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+RUNC lfm3/hadamard_uniform_4 {'wt2_ppl': 11.0463, 'c4_ppl': 19.0841, 'fixed_eff_bpp': 4.125, 'huffman_eff_bpp': 3.6313, 'rans_eff_bpp': 3.6056, 'shannon_eff_bpp': 3.6056} {'piqa': 0.6708, 'arc_easy': 0.6263, 'hellaswag': 0.5725, 'winogrande': 0.5864} 162s
+CHECK_PHASE_B qwen3 3 253.5343 {'wt2_ppl': 253.53428649902344, 'rans_eff_bpp': 2.5312118530273438}
+CHECK_PHASE_B qwen3 4 12.7106 {'wt2_ppl': 12.710573196411133, 'rans_eff_bpp': 3.6049947965712774}
+CHECK_PHASE_B lfm3 3 15.6473 {'wt2_ppl': 15.647335052490234, 'rans_eff_bpp': 2.5317621458910655}
+CHECK_PHASE_B lfm3 4 11.0463 {'wt2_ppl': 11.046265602111816, 'rans_eff_bpp': 3.605581624187096}
+C5_DONE
+STEP_OK C5 2026-12-22T03:46:43Z
+REPORT_DONE 296 lines
+REPORT2_OK
+EARLIER_FILES_UNCHANGED
+CONTROL_DONE 2026-12-22T03:46:44Z
