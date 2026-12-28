@@ -28,7 +28,7 @@ def pairs(m, L):
     for a, b in L: P(f"| {a} − {b} | " + " | ".join(pair(m, a, b, t) for t in KEY) + " |")
     P("")
 N = {"qwen3": "Qwen3", "lfm3": "LFM3"}
-P("# EE 127 Phase C results\n"); P(open(f"{O}/verdict.md").read() if os.path.exists(f"{O}/verdict.md") else "<!--VERDICT-->\n")
+P("# Phase C results\n"); P(open(f"{O}/verdict.md").read() if os.path.exists(f"{O}/verdict.md") else "<!--VERDICT-->\n")
 P("Accuracy is in %, zero-shot (acc_norm; WinoGrande acc). Differences are accuracy points, paired by question, with 95% intervals; bold excludes zero. No correction for multiple comparisons. All sizes include 0.125 bpp for scales.\n")
 P("## C1. Qwen3 ARC-Easy diagnosis\n"); H = j(f"{O}/c1_bit_histograms.json"); P("| Model, run | 2 | 3 | 4 | 5 | 6 | 8 |"); P("|" + "---|" * 7)
 for k, v in H.items(): P(f"| {k} | " + " | ".join(str(v["layers_per_bit"][b]) for b in ("2", "3", "4", "5", "6", "8")) + " |")

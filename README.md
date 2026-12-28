@@ -107,7 +107,7 @@ Not included: the calibration statistics (`.pt` files) and the raw JSON from the
 
 ## Running it
 
-The runs used one RTX 4090 (24 GB) rented on RunPod. `/workspace` is where RunPod mounts its persistent storage, and `ee127_rd_quant` was the project folder there. The scripts have that full path written into them, so either clone to the same location, as below, or replace `/workspace/ee127_rd_quant` in `scripts/` with your own folder.
+The scripts have the project folder `/workspace/ee127_rd_quant` written into them, so either clone to the same location, as below, or replace that path in `scripts/` with your own folder.
 
 ```bash
 git clone https://github.com/abi2024/llm-rate-distortion-quantization /workspace/ee127_rd_quant
