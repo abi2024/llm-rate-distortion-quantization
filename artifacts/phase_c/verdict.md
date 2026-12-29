@@ -5,13 +5,13 @@ Written after review of the tables below. Every number is from those tables. FP1
 **What the drop is.** With plain rounding, Fisher allocation lowers perplexity against uniform at both rates (WT2 -7.7% at R = 3, -13.4% at R = 4) but lowers ARC-Easy by 9.4 points [-11.5, -7.4] at R = 3 and 7.1 points [-8.7, -5.4] at R = 4.
 
 **Ruled out as the main cause.**
-- *2-bit starvation at R = 4.* The R = 4 allocation has no 2-bit layer, so the b >= 3 floor in the brief changes nothing.
+- *2-bit starvation at R = 4.* The R = 4 allocation has no 2-bit layer, so the b >= 3 floor planned for this phase changes nothing.
 - *Calibration text.* Fisher and H from C4 instead of WT2 leave ARC-Easy 9.8 points below uniform at R = 3 and 4.9 below at R = 4. Against WT2 Fisher that is a recovery of 2.2 points [+1.2, +3.2] at R = 4 and none at R = 3.
 - *Empirical instead of true Fisher.* True Fisher is 9.0 points below uniform at R = 3 and 5.9 below at R = 4.
 - *The rounding method.* With GPTQ on both sides, Fisher allocation is still 5.1 points [-7.0, -3.1] below uniform at R = 3 and 7.1 points [-8.6, -5.5] below at R = 4, while its perplexity is 20.1% and 5.2% lower.
 
 **What removes it.**
-- *R = 4, MLP layers kept at 4 bits or more* (my substitute for the b >= 3 floor, not in the brief): ARC-Easy returns to 64.52%, level with uniform (-0.2 [-1.8, +1.4]), for 1.2% higher WT2 perplexity than unconstrained Fisher. Unconstrained Fisher gives MLP layers 3.85 bits on average and attention 4.43; the floor gives 4.07 and 3.76. At R = 4 the drop therefore follows bits being taken from MLP layers.
+- *R = 4, MLP layers kept at 4 bits or more* (my substitute for the planned b >= 3 floor, added after seeing the allocation): ARC-Easy returns to 64.52%, level with uniform (-0.2 [-1.8, +1.4]), for 1.2% higher WT2 perplexity than unconstrained Fisher. Unconstrained Fisher gives MLP layers 3.85 bits on average and attention 4.43; the floor gives 4.07 and 3.76. At R = 4 the drop therefore follows bits being taken from MLP layers.
 - *R = 3, the same floor does not help:* ARC-Easy stays 9.0 points below uniform and WT2 perplexity doubles (93.99 against 45.28).
 - *Hadamard rotation before allocation, both rates.* On rotated weights, Fisher allocation raises ARC-Easy over uniform: +18.3 points [+16.1, +20.5] at R = 3 and +3.3 [+1.7, +4.9] at R = 4. Rotation alone, with uniform bits, is -17.9 [-20.2, -15.6] at R = 3 (WT2 perplexity 253.5) and +0.6 [-1.2, +2.4] at R = 4. Hadamard + Fisher therefore ends level with plain uniform at R = 3 (+0.4 [-1.7, +2.5]) and 3.9 points above it at R = 4, at 0.04 to 0.05 bpp larger rANS size than plain uniform.
 

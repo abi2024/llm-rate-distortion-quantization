@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Phase C. Waits for the smoke test; starts the full run only if every smoke task finished. Each step gets two tries and resumes from saved results.
-export HF_HOME=/workspace/ee127_rd_quant/hf TOKENIZERS_PARALLELISM=false OMP_NUM_THREADS=4 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
-cd /workspace/ee127_rd_quant/scripts
+export HF_HOME=/workspace/rd_quant/hf TOKENIZERS_PARALLELISM=false OMP_NUM_THREADS=4 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+cd /workspace/rd_quant/scripts
 until grep -q '^EXIT' ../logs/smokec.log; do sleep 3; done
 for i in 1 2 3 4; do grep -q "^C$i"_DONE ../logs/smokec.log || { echo "SMOKE_FAILED C$i, full run not started"; exit 1; }; done
 echo "SMOKE_OK $(date -u +%FT%TZ)"

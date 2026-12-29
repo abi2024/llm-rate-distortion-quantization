@@ -6,7 +6,7 @@ import numpy as np
 
 BITS = (2, 3, 4, 5, 6, 8)
 TARGETS = (2.25, 2.5, 3.0, 3.5, 4.0)
-ROOT = "/workspace/ee127_rd_quant"
+ROOT = "/workspace/rd_quant"
 TMP = "/tmp/rdq"
 
 

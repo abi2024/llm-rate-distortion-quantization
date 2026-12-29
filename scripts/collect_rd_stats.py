@@ -97,6 +97,6 @@ out = dict(meta=dict(model=MODELS[a.model], n_chunks=a.n, seq_len=SEQ, dataset="
                      bits=BITS, group=GROUP, quantizer="symmetric RTN, scale=max|w|/(2^(b-1)-0.5) in FP16, groups along d_in", bennett_c=C,
                      D_def="tr(E H E^T), H = X^T X / n_tokens", backbone_params=sum(r["n_params"] for r in layers.values()),
                      seconds=dict(calibration=t_cal, stats=t_stats, total=total), nonfinite_layers=bad, direct_check=check), layers=layers)
-path = f"/workspace/ee127_rd_quant/artifacts/rd_stats_{a.model}.pt"
+path = f"/workspace/rd_quant/artifacts/rd_stats_{a.model}.pt"
 torch.save(out, path)
 print("SAVED", path, "params", out["meta"]["backbone_params"], "bad", bad, f"calib {t_cal:.1f}s stats {t_stats:.1f}s total {total:.1f}s peakVRAM {torch.cuda.max_memory_allocated()/2**30:.1f}", flush=True)

@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt, numpy as np, torch
 from matplotlib.colors import BoundaryNorm, ListedColormap, LogNorm
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch, Rectangle
-ROOT = "/workspace/ee127_rd_quant"; OUT = f"{ROOT}/plots"; os.makedirs(OUT, exist_ok=True)
+ROOT = "/workspace/rd_quant"; OUT = f"{ROOT}/plots"; os.makedirs(OUT, exist_ok=True)
 plt.rcParams.update({"font.size": 18, "axes.titlesize": 20, "axes.labelsize": 18, "xtick.labelsize": 16, "ytick.labelsize": 16, "legend.fontsize": 16, "axes.spines.top": False, "axes.spines.right": False,
                      "axes.titlelocation": "left", "legend.frameon": False, "svg.fonttype": "none", "figure.constrained_layout.use": True, "savefig.dpi": 300})
 NAME = {"qwen3": "Qwen3-1.7B", "lfm3": "LFM3-1.7B"}; MODELS = ("qwen3", "lfm3"); BITS = (2, 3, 4, 5, 6, 8)

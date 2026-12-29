@@ -5,7 +5,7 @@ import torch, torch.nn as nn
 from rdq_common import MODELS, load, backbone_linears, layer_index, is_mlp, wt2_ids, ppl
 
 N = 16
-OUT = "/workspace/ee127_rd_quant/results/gate1.json"
+OUT = "/workspace/rd_quant/results/gate1.json"
 rep = {"gpu": torch.cuda.get_device_name(0),
        "vram_gib": round(torch.cuda.get_device_properties(0).total_memory / 2**30, 2),
        "torch": torch.__version__}

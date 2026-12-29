@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Phase B: every step gets two tries (first offline from cache, then online); a failed step never blocks the next one.
-export HF_HOME=/workspace/ee127_rd_quant/hf TOKENIZERS_PARALLELISM=false OMP_NUM_THREADS=4 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
-cd /workspace/ee127_rd_quant/scripts
+export HF_HOME=/workspace/rd_quant/hf TOKENIZERS_PARALLELISM=false OMP_NUM_THREADS=4 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+cd /workspace/rd_quant/scripts
 FAILED=0
 step() {
   local name=$1; shift
@@ -20,5 +20,5 @@ step B2_lfm3 python -u run_phase_b.py hadamard lfm3
 step B4_plots_early python -u generate_plots.py
 step B3_lm_eval python -u run_lm_eval.py
 step B4_plots_final python -u generate_plots.py
-sha256sum -c <(sed 's#  #  /workspace/ee127_rd_quant/results/#' ../results/baseline.sha256)
+sha256sum -c <(sed 's#  #  /workspace/rd_quant/results/#' ../results/baseline.sha256)
 echo "PHASE_B_DONE failed_steps=$FAILED $(date -u +%FT%TZ)"

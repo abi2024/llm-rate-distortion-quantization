@@ -1,6 +1,6 @@
 """Phase C plots: plots 1-4 redrawn with the final numbers, plus plot 5 (drift by depth). Writes to plots/phase_c; the Phase B plots are untouched."""
 import json, os, re
-SRC = open("/workspace/ee127_rd_quant/scripts/generate_plots.py").read()
+SRC = open("/workspace/rd_quant/scripts/generate_plots.py").read()
 def sub(a, b):
     global SRC
     assert SRC.count(a) == 1, (SRC.count(a), a[:60]); SRC = SRC.replace(a, b)
@@ -30,5 +30,5 @@ def plot5():
 
 '''
 sub("\nbad = 0\n", PLOT5 + "\nbad = 0\n"); sub("(plot1, plot2, plot3, plot4)", "(plot1, plot2, plot3, plot4, plot5)")
-PC = json.load(open("/workspace/ee127_rd_quant/artifacts/phase_c/results_phase_c.json"))
+PC = json.load(open("/workspace/rd_quant/artifacts/phase_c/results_phase_c.json"))
 exec(compile(SRC, "generate_plots_c", "exec"))
