@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
-export HF_HOME=/workspace/ee127_rd_quant/hf TOKENIZERS_PARALLELISM=false OMP_NUM_THREADS=4
-cd /workspace/ee127_rd_quant/scripts
+export HF_HOME=/workspace/rd_quant/hf TOKENIZERS_PARALLELISM=false OMP_NUM_THREADS=4
+cd /workspace/rd_quant/scripts
 for m in qwen3 lfm3; do
   test -f ../artifacts/rd_stats_$m.awqgrid.pt || cp ../artifacts/rd_stats_$m.pt ../artifacts/rd_stats_$m.awqgrid.pt
   python -u collect_rd_stats.py $m

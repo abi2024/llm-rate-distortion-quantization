@@ -1,6 +1,6 @@
 """Phase C tables. Every number is read from saved JSON; the verdict section is written after review."""
 import json, math, os
-R = "/workspace/ee127_rd_quant"; O = f"{R}/artifacts/phase_c"; j = lambda p: json.load(open(p))
+R = "/workspace/rd_quant"; O = f"{R}/artifacts/phase_c"; j = lambda p: json.load(open(p))
 S = j(f"{O}/results_phase_c.json"); LB = j(f"{R}/artifacts/results_lm_eval.json")["results"]; FI = {m: j(f"{R}/results/results_{m}_fisher.json")["runs"] for m in ("qwen3", "lfm3")}
 HD = {m: j(f"{R}/artifacts/results_{m}_hadamard.json")["runs"] for m in ("qwen3", "lfm3")}
 KEY = dict(piqa="acc_norm", arc_easy="acc_norm", hellaswag="acc_norm", winogrande="acc"); out = []; P = out.append

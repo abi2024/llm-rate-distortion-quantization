@@ -5,7 +5,7 @@ import torch, torch.nn.functional as Fn
 from rdq_common import MODELS, load, backbone_linears, wt2_ids
 from rdq_quant import BITS, quantize
 
-C = math.pi * math.e / 6; ROOT = "/workspace/ee127_rd_quant"; T = 2048
+C = math.pi * math.e / 6; ROOT = "/workspace/rd_quant"; T = 2048
 ap = argparse.ArgumentParser(); ap.add_argument("model"); ap.add_argument("--nh", type=int, default=128); ap.add_argument("--nf", type=int, default=64)
 ap.add_argument("--nj", type=int, default=32); ap.add_argument("--smoke", action="store_true"); a = ap.parse_args()
 if a.smoke: a.nh, a.nf, a.nj = 8, 2, 1

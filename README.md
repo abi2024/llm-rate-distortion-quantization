@@ -107,11 +107,11 @@ Not included: the calibration statistics (`.pt` files) and the raw JSON from the
 
 ## Running it
 
-The scripts have the project folder `/workspace/ee127_rd_quant` written into them, so either clone to the same location, as below, or replace that path in `scripts/` with your own folder.
+The scripts have the project folder `/workspace/rd_quant` written into them, so either clone to the same location, as below, or replace that path in `scripts/` with your own folder. Files in `logs/` show the folder name in use when the runs were made, which was different.
 
 ```bash
-git clone https://github.com/abi2024/llm-rate-distortion-quantization /workspace/ee127_rd_quant
-cd /workspace/ee127_rd_quant && mkdir -p results artifacts plots logs
+git clone https://github.com/abi2024/llm-rate-distortion-quantization /workspace/rd_quant
+cd /workspace/rd_quant && mkdir -p results artifacts plots logs
 pip install -r requirements.txt
 ```
 

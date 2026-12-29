@@ -5,7 +5,7 @@ import numpy as np, torch, torch.nn.functional as Fn
 from rdq_common import backbone_linears, load, wt2_ids
 from rdq_quant import BITS, GROUP, quantize
 from run_rd_sweep import huffman_lengths, rans_job
-SMOKE = os.environ.get("SMOKE") == "1"; ROOT = "/workspace/ee127_rd_quant"; OUT = f"{ROOT}/artifacts/phase_c" + ("_smoke" if SMOKE else ""); os.makedirs(OUT, exist_ok=True)
+SMOKE = os.environ.get("SMOKE") == "1"; ROOT = "/workspace/rd_quant"; OUT = f"{ROOT}/artifacts/phase_c" + ("_smoke" if SMOKE else ""); os.makedirs(OUT, exist_ok=True)
 STORE = f"{OUT}/results_phase_c.json"; T = 2048; CH = 2 if SMOKE else 64
 TASKS = ["piqa", "arc_easy", "hellaswag", "winogrande"]
 torch.set_grad_enabled(False)

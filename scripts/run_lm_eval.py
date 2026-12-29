@@ -4,7 +4,7 @@ from lm_eval.models.huggingface import HFLM
 from rdq_common import backbone_linears, load, ppl, wt2_ids
 from rdq_quant import quantize
 ap = argparse.ArgumentParser(); ap.add_argument("--smoke", action="store_true"); a = ap.parse_args()
-ROOT = "/workspace/ee127_rd_quant"; out = f"{ROOT}/artifacts/results_lm_eval{'_smoke' if a.smoke else ''}.json"
+ROOT = "/workspace/rd_quant"; out = f"{ROOT}/artifacts/results_lm_eval{'_smoke' if a.smoke else ''}.json"
 TASKS = ["piqa", "arc_easy", "hellaswag", "winogrande"]; torch.set_grad_enabled(False)
 res = json.load(open(out)) if os.path.exists(out) and not a.smoke else dict(meta=dict(tasks=TASKS, num_fewshot=0, lm_eval=lm_eval.__version__, bos="tokenizer default (none)", primary=dict(piqa="acc_norm", arc_easy="acc_norm", hellaswag="acc_norm", winogrande="acc")), results={})
 main = ["fp16", "uniform_3", "empirical_rd_3.0", "uniform_4", "empirical_rd_4.0"]
